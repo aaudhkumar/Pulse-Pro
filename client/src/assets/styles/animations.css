@@ -1,0 +1,43 @@
+
+@keyframes noir-glitch {
+  0% { clip-path: inset(80% 0 0 0); transform: translate(-2px, -2px); }
+  10% { clip-path: inset(10% 0 85% 0); transform: translate(2px, 2px); }
+  20% { clip-path: inset(80% 0 0 0); transform: translate(-2px, -2px); }
+  30% { clip-path: inset(10% 0 85% 0); transform: translate(2px, 2px); }
+  40% { clip-path: inset(80% 0 0 0); transform: translate(-2px, -2px); }
+  50% { clip-path: inset(0% 0 0% 0); transform: translate(0, 0); }
+}
+
+.animate-noir-glitch {
+  animation: noir-glitch 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+@keyframes sync-pulse {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.4; filter: brightness(0.8); }
+}
+
+.animate-sync-pulse {
+  animation: sync-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.scanline {
+  width: 100%;
+  height: 100px;
+  z-index: 99;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.02) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  opacity: 0.1;
+  position: absolute;
+  bottom: 100%;
+  animation: scanline 8s linear infinite;
+}
+
+@keyframes scanline {
+  0% { bottom: 100%; }
+  100% { bottom: -100px; }
+}

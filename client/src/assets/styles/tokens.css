@@ -1,0 +1,11 @@
+:root {
+  
+  --obsidian-base: #000000;
+  --obsidian-surface: #050505;
+  --obsidian-elevated: #0D0D0E;
+  --graphite-border: rgba(255, 255, 255, 0.05);
+  
+  
+  --pulse-luminance: #FFFFFF;
+  --pulse-dim: rgba(255, 255, 255, 0.4);
+}
